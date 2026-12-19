@@ -14,7 +14,11 @@
 
 ## `about`
 
-Computer Engineering undergraduate at **Universitas Syiah Kuala** (Aceh, Indonesia). Focused on 3D game development in Unity, lightweight Windows utilities in Rust, automation scripts, and multiplayer servers.
+Hey, I'm **Risyad** — a Computer Engineering student at **Universitas Syiah Kuala** (Aceh, Indonesia) who likes turning random ideas into actual working stuff, mostly games, desktop tools, and interactive systems.
+
+Most of what I know comes from building things directly, breaking them, fixing whatever pops up, and slowly figuring out how the systems underneath actually work. I use AI heavily in my workflow too — for brainstorming, debugging, prototyping, and picking up unfamiliar concepts faster. Not as a shortcut, just as a way to experiment and build without getting stuck forever.
+
+Right now I'm bouncing between **Apathy: Quiet District** (a 3D Unity 6 game project) and **tetheRing** (a lightweight Windows P2P virtual LAN built in Rust). Outside of coding, I'm slowly making peace with Physics — though the formulas don't seem equally interested in making peace with me.
 
 ---
 
